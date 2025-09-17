@@ -1,0 +1,6 @@
+tup1 = (4,3,2,2,-1,18)
+tup2 = (2,4,8,8,3,2,9)
+tup3 = 5(tup1)
+tup4 = 5(tup2)
+print(tup3)
+print(tup4)
